@@ -1,3 +1,4 @@
+# One egg, seriously upgraded.
 import os
 
 # Revised: trimmed under 180 chars, kept the technique front and centre.
